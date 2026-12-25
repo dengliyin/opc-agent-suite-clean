@@ -1,0 +1,23 @@
+# Local OS/editor files
+.DS_Store
+*.swp
+*.tmp
+
+# Python runtime
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime outputs and private config
+software/Script-Adaptation-app/projects/
+software/Script-Adaptation-app/outputs/
+software/Script-Adaptation-app/app_config.json
+software/Script-Adaptation-app/fastmoss_config.json
+software/Script-Adaptation-app/**/agent_secrets.local.json
+software/Script-Adaptation-app/**/backups/
+software/Script-Adaptation-app/**/*.bak
+software/Script-Adaptation-app/**/*.bak_*
+
+# Local logs
+*.log

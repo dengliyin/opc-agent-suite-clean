@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>片段产出智能体入口</title>
+    <link rel="stylesheet" href="/styles.css?v=workspace-layout-20260828" />
+    <link rel="stylesheet" href="/opc-theme.css?v=20260828-contrast1" />
+  </head>
+  <body class="opc-agent">
+    <div class="portal-shell">
+      <header class="portal-header">
+        <div>
+          <h1>片段产出智能体</h1>
+          <p class="muted">选择视频模型，进入后切换纯 AI 或 AI＋实拍混剪线路</p>
+        </div>
+        <div class="toolbar">
+          <a class="button secondary nav-link opc-home-link" href="http://127.0.0.1:8888/">返回控制台</a>
+          <a class="button secondary nav-link" href="/settings">路径设置</a>
+          <a class="button secondary nav-link" href="/api-settings">API 设置</a>
+        </div>
+      </header>
+
+      <main class="portal-grid">
+        <a class="portal-option available" href="/omni">
+          <span class="portal-option-title">Omni 片段产出</span>
+          <span class="portal-option-meta">纯 AI / 混剪钩子与 CTA · 人物图、故事版图、Omni 视频</span>
+        </a>
+        <a class="portal-option available" href="/grok">
+          <span class="portal-option-title">Grok 片段产出</span>
+          <span class="portal-option-meta">纯 AI / 混剪钩子与 CTA · 人物图、故事版图、Grok 视频</span>
+        </a>
+        <a class="portal-option available" href="/seedance">
+          <span class="portal-option-title">Seedance 片段产出</span>
+          <span class="portal-option-meta">纯 AI / 混剪钩子与 CTA · 角色参考板、故事版图、Seedance 视频</span>
+        </a>
+        <a class="portal-option available" href="/minimax">
+          <span class="portal-option-title">MiniMax 片段产出</span>
+          <span class="portal-option-meta">纯 AI / 混剪钩子与 CTA · 角色参考板、故事版图、MiniMax 视频</span>
+        </a>
+        <a class="portal-option available" href="/assembly">
+          <span class="portal-option-title">片段合成</span>
+          <span class="portal-option-meta">扫描已归档片段，合成成品视频并清理中间素材</span>
+        </a>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Omni 片段产出智能体</title>
+    <link rel="stylesheet" href="/styles.css?v=job-detail-contrast-20260831" />
+    <link rel="stylesheet" href="/opc-theme.css?v=20260828-contrast1" />
+  </head>
+  <body class="opc-agent">
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>Omni 片段产出智能体</h1>
+          <div id="configLine" class="config-line"></div>
+          <div id="globalAgentStatus" class="global-agent-status"></div>
+        </div>
+        <div class="toolbar">
+          <a class="button secondary nav-link opc-home-link" href="http://127.0.0.1:8888/">控制台</a>
+          <a class="button secondary nav-link" href="/">入口</a>
+          <label class="toggle">
+            <input id="overwriteToggle" type="checkbox" />
+            <span>强制重跑</span>
+          </label>
+          <label class="toggle concurrency-toggle">
+            <span>脚本并发</span>
+            <select id="concurrencySelect" aria-label="脚本并发数"></select>
+          </label>
+          <button id="refreshButton" class="button secondary" type="button">增量扫描</button>
+          <button id="fullRefreshButton" class="button secondary" type="button">强制完整校验</button>
+          <button id="cancelButton" class="button danger" type="button" disabled>停止任务</button>
+          <button data-stage="characters" class="button secondary run-button" type="button">功能1 生成人物图</button>
+          <button data-stage="storyboards" class="button secondary run-button" type="button">功能2 生成故事版图</button>
+          <button data-stage="videos" class="button secondary run-button" type="button" title="输入：故事板仅作导演参考（不进入成片）+ 当前片段逐镜头脚本">功能3 故事版图 → 视频</button>
+          <button data-stage="direct_videos" class="button secondary run-button" type="button" title="输入：第1张产品主参考图 + 第2张人物图 + ### 镜头后的脚本">功能4 产品图+人物图 → 视频</button>
+          <button data-stage="smart" class="button primary run-button" type="button" title="一键按顺序执行功能1、功能2、功能3；最终视频仍由功能3生成">功能6 一键完整流程（1→2→3）</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="panel product-panel">
+          <div class="panel-heading">
+            <h2>产品脚本</h2>
+            <div class="heading-actions">
+              <span id="summaryLine" class="muted"></span>
+              <button id="selectCompletedScriptsButton" class="mini-button" type="button">选有视频</button>
+              <button id="exportSelectedButton" class="mini-button primary-mini" type="button">导出已选</button>
+              <button id="restoreSelectedButton" class="mini-button primary-mini" type="button" hidden>恢复生成</button>
+              <button id="archiveToggleButton" class="mini-button" type="button">查看归档</button>
+              <button id="selectAllScriptsButton" class="mini-button" type="button">全选</button>
+              <button id="clearScriptSelectionButton" class="mini-button" type="button">清空</button>
+              <button id="deleteSelectedScriptsButton" class="mini-button danger-mini" type="button">删除所选</button>
+            </div>
+          </div>
+          <div id="scriptList" class="script-list"></div>
+        </section>
+
+        <section class="panel segment-panel">
+          <div class="segment-status">
+            <div class="panel-heading">
+              <h2 id="selectedTitle">片段状态</h2>
+              <span id="selectedMeta" class="muted"></span>
+            </div>
+            <div id="segmentTable" class="segment-table"></div>
+          </div>
+          <div class="script-preview">
+            <div class="script-preview-heading">
+              <h3>脚本文本</h3>
+              <span id="scriptPreviewMeta" class="muted"></span>
+            </div>
+            <pre id="scriptPreviewContent" class="script-preview-content">请选择脚本</pre>
+          </div>
+        </section>
+
+        <aside class="side-column">
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>任务日志</h2>
+              <span id="jobState" class="muted"></span>
+            </div>
+            <div id="jobProgress" class="progress"><span></span></div>
+            <div id="jobLogs" class="log-list"></div>
+          </section>
+        </aside>
+      </main>
+    </div>
+    <script>window.AGENT_API_BASE = "/omni/api";</script>
+    <script src="/app.js?v=script-revisions-20261109"></script>
+  </body>
+</html>

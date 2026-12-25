@@ -1,0 +1,4 @@
+# Local transcription dependencies; macOS uses the separately prepared MLX runtime.
+faster-whisper==1.2.1; sys_platform != "darwin"
+huggingface-hub==0.36.0; sys_platform != "darwin"
+av==16.0.1; sys_platform != "darwin"

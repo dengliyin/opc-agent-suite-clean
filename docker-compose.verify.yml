@@ -1,0 +1,36 @@
+services:
+  console:
+    ports: !override
+      - "127.0.0.1:18888:8888"
+
+  script-analysis:
+    ports: !override
+      - "127.0.0.1:19992:9992"
+
+  script-generation:
+    ports: !override
+      - "127.0.0.1:19993:9993"
+
+  script-adaptation:
+    ports: !override
+      - "127.0.0.1:19994:9994"
+
+  video-generation:
+    ports: !override
+      - "127.0.0.1:19995:9995"
+
+  finished-video-manager:
+    ports: !override
+      - "127.0.0.1:19996:9996"
+
+  hybrid-video-mixer:
+    ports: !override
+      - "127.0.0.1:20000:10000"
+
+  hybrid-audio-generation:
+    ports: !override
+      - "127.0.0.1:20004:10004"
+
+  unified-script-agent:
+    ports: !override
+      - "127.0.0.1:20006:10006"

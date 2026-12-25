@@ -1,0 +1,70 @@
+.DS_Store
+.env
+.env.*
+!.env.docker.example
+.runtime/
+/output/playwright/
+.workbuddy/
+
+# Python environments and caches
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.py[cod]
+
+# Logs, process state, databases, and temporary files
+**/*.log
+**/*.pid
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.tmp
+**/*.bak
+**/*.bak_*
+
+# Local secrets and machine-specific configuration
+**/agent_secrets.local.json
+**/*.pem
+**/*.key
+**/settings.local.json
+**/paths.local.json
+Video-Collection/config.json
+Hybrid-Video-Collection/config.json
+Script-Generation/app_config.json
+Script-Generation/fastmoss_config.json
+OPC-Console/runtime/
+Script-Generation/opc_engine/features/script_generation/config/inputs.json
+Script-Generation/opc_engine/features/script_generation/config/model_settings.json
+Script-Generation/workflow_configs/**/config/inputs.json
+Video-Generation/.env
+Finished-Video-Manager/data/
+Finished-Video-Manager/config/product_mappings.json
+Infinite-Canvas-Agent/
+
+# Browser state and generated application data
+**/browser-profile/
+**/run_logs/
+**/logs/
+**/outputs/
+**/projects/
+**/downloads/
+**/storage/
+Video-Collection/data/product_info_options.json
+Hybrid-Video-Collection/data/product_info_options.json
+Script-Generation/runtime/
+Script-Generation/workflow_configs/unified_console/runtime/
+Video-Generation/assembly/data/
+Video-Generation/assembly/media/
+Video-Generation/assembly/runs/
+
+# Offline renderer binaries are installed separately.
+Video-Generation/assembly/runtime/
+
+# Large media and generated archives
+**/*.mp4
+**/*.mov
+**/*.m4v
+**/*.webm
+**/*.zip
+**/*.tar
+**/*.tar.gz
